@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  width: 100%;
+  /* background-color: red; */
+  background: linear-gradient(to left, #553570, #4b6bb9, #5579d2);
+}
+
+.container {
+  box-shadow: 0 0 8px black;
+  border-radius: 20px;
+  width: 1400px;
+  margin: 50px auto;
+}
+
+.header {
+  width: 100%;
+  height: 100px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background: linear-gradient(to left, #553570, #4b6bb9, #5579d2);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header h1 {
+  font-size: 32px;
+  color: white;
+  letter-spacing: 2px;
+  font-weight: normal;
+}
+
+.wrapper {
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  background-color: white;
+  display: flex;
+  /* align-items: center; */
+}
+
+.form {
+  background-color: rgb(249, 249, 249);
+  padding: 40px;
+}
+.form-wrapper {
+  width: 400px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 0 10px rgb(218, 218, 218);
+}
+.form-title {
+  font-size: 30px;
+  width: 250px;
+  color: black;
+  font-weight: bold;
+}
+
+.form-group {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input {
+  outline: none;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid grey;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: border 0.3s ease;
+}
+.form-group input.error {
+  border: 2px solid red;
+  box-shadow: 0 0 5px rgba(255, 0, 0, 0.4);
+}
+.form-group input:focus {
+  border: 2px solid blue;
+}
+.form-group label {
+  font-size: 18px;
+  color: rgb(77, 77, 77);
+}
+
+.sale {
+  display: none;
+}
+
+.checkbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.checkbox input {
+  height: 20px;
+  width: 20px;
+}
+
+.submit {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  background: linear-gradient(to left, #553570, #4b6bb9, #5579d2);
+}
+
+.content {
+  width: calc(100% - 400px);
+  padding: 30px;
+  /* height: 100%; */
+
+  gap: 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.filter-product {
+  padding: 30px;
+  width: 100%;
+  border-radius: 10px;
+  background-color: rgb(249, 249, 249);
+}
+.filter-product-text {
+  font-size: 32px;
+}
+.filter-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 20px;
+}
+.filter-form label {
+  font-size: 18px;
+}
+.filter-form select {
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 8px;
+  outline: none;
+  border: 1px solid grey;
+}
+
+.filter-form select option {
+  outline: none;
+  border: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgb(218, 218, 218);
+  overflow: hidden;
+  border: none;
+}
+
+thead {
+  background: linear-gradient(to left, #553570, #4b6bb9, #5579d2);
+  color: white;
+}
+
+th,
+td {
+  padding: 20px;
+  border: none;
+}
+
+td img {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+td button {
+  padding: 6px;
+  border: 0.5px solid grey;
+  border-radius: 4px;
+}
+td button.edit-btn {
+  background-color: yellow;
+}
+td button.delete-btn {
+  background-color: red;
+  color: white;
+}
+
+.product-none {
+  font-size: 24px;
+  color: grey;
+  font-weight: bold;
+}
+.product-enter {
+  font-size: 20px;
+  color: gray;
+}
+
+tr + tr td {
+  border-top: 1px solid rgba(128, 128, 128, 0.885);
+}

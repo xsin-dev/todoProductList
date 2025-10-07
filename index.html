@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Product List</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Mahsulot Boshqaruvi</h1>
+        </div>
+        <div class="wrapper">
+            <form class="form" id="form">
+                <div class="form-wrapper">
+                    <h2 class="form-title">Yangi Mahsulot Qo'shish</h2>
+                    <div class="form-group">
+                        <label for="name">Mahsulot nomi:</label>
+                        <input type="text" id="name" placeholder="Mahsulot nomini kiriting...">
+                    </div>
+                    <div class="form-group">
+                        <label for="url">Rasm URL:</label>
+                        <input type="url" id="url" placeholder="Mahsulot manzilini kiriting...">
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Narxi:</label>
+                        <input type="number" id="price" placeholder="Mahsulot narxini kiriting...">
+                    </div>
+                    <div class="form-group">
+                        <label for="count">Sotib olish soni:</label>
+                        <input type="number" id="count" placeholder="Mahsulot sonini kiriting...">
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="isSale" placeholder="Mahsulot sonini kiriting...">
+                        <label for="isSale">Skidkada</label>
+                    </div>
+                    <div class="form-group sale">
+                        <label for="sale">Skidka foizi</label>
+                        <input type="number" id="sale" placeholder="Foizda kiriting...">
+                    </div>
+                    <button class="submit" type="submit">Saqlash</button>
+                </div>
+            </form>
+
+            <div class="content">
+                <div class="filter-product">
+                    <h2 class="filter-product-text">Filter</h2>
+                    <form class="filter-form">
+                        <label for="category">Tartiblash:</label>
+                        <select name="category" id="category">
+                            <option value="">Filterni tanlang</option>
+                            <option value="">A-Z (Alfabet)</option>
+                            <option value="">Z-A (Alfabet teskari)</option>
+                            <option value="">Narx yuqoridan pastka</option>
+                            <option value="">Narx pastdan yuqoriga</option>
+                        </select>
+                    </form>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rasm</th>
+                            <th>Nomi</th>
+                            <th>Narxi</th>
+                            <th>Soni</th>
+                            <th>Skidka</th>
+                            <th>Amallar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cards-list">
+                        <!-- <tr>
+                            <td>
+                                <img src="https://t4.ftcdn.net/jpg/00/59/96/75/360_F_59967553_9g2bvhTZf18zCmEVWcKigEoevGzFqXzq.jpg"
+                                    alt="olma">
+                            </td>
+                            <td>Olma</td>
+                            <td>20000 so'm</td>
+                            <td>20ta</td>
+                            <td>
+                                <p>10%</p>
+                            </td>
+                            <td class="actions">
+                                <button class="edit-btn">
+                                    <i class="fa-solid fa-pen"></i>
+                                </button>
+                                <button class="delete-btn">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </td>
+                        </tr> -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
